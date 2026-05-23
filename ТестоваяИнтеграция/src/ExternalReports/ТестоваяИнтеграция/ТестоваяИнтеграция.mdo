@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:ExternalReport xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" uuid="a280e158-6325-40c6-960c-6a4780adaf2a">
+  <producedTypes>
+    <objectType typeId="ff45310e-3554-40e8-b6bb-68a248644fe7" valueTypeId="0311c374-5101-4b96-977c-7c2f1078083a"/>
+  </producedTypes>
+  <name>ТестоваяИнтеграция</name>
+  <synonym>
+    <key>ru</key>
+    <value>Тестовая интеграция</value>
+  </synonym>
+  <containedObjects classId="e41aff26-25cf-4bb6-b6c1-3f478a75f374" objectId="20266d20-3f8c-41ef-b030-73c36f2a7350"/>
+  <mainDataCompositionSchema>ExternalReport.ТестоваяИнтеграция.Template.ОсновнаяСхемаКомпоновкиДанных</mainDataCompositionSchema>
+  <templates uuid="7d1b90b9-5fc6-49ab-a36a-a392d37c7d9e">
+    <name>ОсновнаяСхемаКомпоновкиДанных</name>
+    <synonym>
+      <key>ru</key>
+      <value>Основная схема компоновки данных</value>
+    </synonym>
+    <templateType>DataCompositionSchema</templateType>
+  </templates>
+</mdclass:ExternalReport>

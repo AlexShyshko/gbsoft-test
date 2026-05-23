@@ -1,0 +1,49 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:Configuration xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" xmlns:mdclassExtension="http://g5.1c.ru/v8/dt/metadata/mdclass/extension" uuid="bc06f8f8-cdd8-4046-a39d-28da9bed33a2">
+  <name>ТестовоеПерепроведение</name>
+  <synonym>
+    <key>ru</key>
+    <value>Тестовое перепроведение</value>
+  </synonym>
+  <objectBelonging>Adopted</objectBelonging>
+  <extension xsi:type="mdclassExtension:ConfigurationExtension">
+    <defaultRunMode>Checked</defaultRunMode>
+    <usePurposes>Checked</usePurposes>
+    <commandInterface>Extended</commandInterface>
+    <mainSectionCommandInterface>Extended</mainSectionCommandInterface>
+    <defaultLanguage>Checked</defaultLanguage>
+    <interfaceCompatibilityMode>Checked</interfaceCompatibilityMode>
+    <compatibilityMode>Checked</compatibilityMode>
+    <defaultStyle>Extended</defaultStyle>
+    <defaultRoles>Extended</defaultRoles>
+  </extension>
+  <containedObjects classId="9cd510cd-abfc-11d4-9434-004095e12fc7" objectId="cc218c48-2297-4bb3-8820-4c9799d303ad"/>
+  <containedObjects classId="9fcd25a0-4822-11d4-9414-008048da11f9" objectId="411c5169-3c6e-43ae-948f-3a5ca1919bdc"/>
+  <containedObjects classId="e3687481-0a87-462c-a166-9f34594f9bba" objectId="1d70f6f5-1ea6-4fa1-b2c3-d1165f9b0a19"/>
+  <containedObjects classId="9de14907-ec23-4a07-96f0-85521cb6b53b" objectId="0fe6c7bc-e9e1-4034-8ef0-91a7840b96e8"/>
+  <containedObjects classId="51f2d5d8-ea4d-4064-8892-82951750031e" objectId="54008881-b2c4-4215-9b22-687d7a4ac482"/>
+  <containedObjects classId="e68182ea-4237-4383-967f-90c1e3370bc7" objectId="e1c1c08b-c9e0-49d6-a782-5014b74ae08c"/>
+  <containedObjects classId="fb282519-d103-4dd3-bc12-cb271d631dfc" objectId="964f8a0f-9ff3-4eec-a26f-cd508e505757"/>
+  <keepMappingToExtendedConfigurationObjectsByIDs>true</keepMappingToExtendedConfigurationObjectsByIDs>
+  <namePrefix>ТП_</namePrefix>
+  <configurationExtensionCompatibilityMode>8.3.14</configurationExtensionCompatibilityMode>
+  <configurationExtensionPurpose>Customization</configurationExtensionPurpose>
+  <defaultRunMode>ManagedApplication</defaultRunMode>
+  <usePurposes>PersonalComputer</usePurposes>
+  <scriptVariant>Russian</scriptVariant>
+  <defaultRoles>Role.ТП_ОсновнаяРоль</defaultRoles>
+  <defaultLanguage>Language.Русский</defaultLanguage>
+  <compatibilityMode>8.3.14</compatibilityMode>
+  <languages uuid="f7505fc5-ff4e-42cd-a183-2fdde44bc710" extendedConfigurationObject="db4a9ccb-9ef5-4b3c-8577-b6fe5db1b62e">
+    <name>Русский</name>
+    <objectBelonging>Adopted</objectBelonging>
+    <extension xsi:type="mdclassExtension:LanguageExtension">
+      <extendedConfigurationObject>Checked</extendedConfigurationObject>
+      <languageCode>Checked</languageCode>
+    </extension>
+    <languageCode>ru</languageCode>
+  </languages>
+  <roles>Role.ТП_ОсновнаяРоль</roles>
+  <commonModules>CommonModule.ТП_ОбщийМодуль</commonModules>
+  <dataProcessors>DataProcessor.ТестовоеПерепроведение</dataProcessors>
+</mdclass:Configuration>
